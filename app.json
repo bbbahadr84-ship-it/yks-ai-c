@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "YKS AI COACH",
+    "slug": "yks-ai-coach-private",
+    "version": "0.3.1",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "scheme": "ykscoach",
+    "android": {
+      "package": "app.ykscoach.private",
+      "versionCode": 4,
+      "softwareKeyboardLayoutMode": "pan",
+      "permissions": []
+    },
+    "plugins": [
+      "expo-clipboard"
+    ],
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}
